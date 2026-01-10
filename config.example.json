@@ -1,0 +1,12 @@
+{
+  "path": ".",
+  "port": 8000,
+  "autoPort": true,
+  "bind": "127.0.0.1",
+  "openBrowser": false,
+  "openPath": "/api/status",
+  "quiet": false,
+  "writePid": true,
+  "pidFileName": ".local-api-mock.pid",
+  "delayMs": 0
+}
